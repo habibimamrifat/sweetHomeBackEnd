@@ -2,5 +2,5 @@
 node_modules/
 
 # Ignore environment variable file
-.env
 .vercel
+config.bat
